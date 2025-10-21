@@ -39,9 +39,7 @@ dtbo-y += st/canoe-nfc.dtbo \
 endif
 
 ifeq ($(CONFIG_ARCH_ART), y)
-dtbo-y += st/art-nfc.dtbo
-endif
-ifeq ($(0), y)
+dtbo-y += st/art-nfc.dtbo \
           nxp/art-nfc.dtbo \
           nxp/art-nfc-sn220.dtbo
 endif
