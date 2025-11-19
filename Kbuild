@@ -30,6 +30,7 @@ endif
 
 ifeq ($(CONFIG_ARCH_RAVELIN),y)
 dtbo-y += nxp/ravelin-nfc.dtbo
+dtbo-y += nxp/montague-hsp-idp-nfc.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_CANOE), y)
@@ -47,6 +48,14 @@ endif
 ifeq ($(CONFIG_ARCH_YUPIK), y)
 dtbo-y += nxp/yupik-wcn6750-nfc.dtbo
 dtbo-y += nxp/yupik-qca6490-nfc.dtbo
+endif
+
+ifeq ($(CONFIG_ARCH_BENGAL),y)
+dtbo-y += nxp/bengal-nfc.dtbo
+endif
+
+ifeq ($(CONFIG_ARCH_KHAJE),y)
+dtbo-y += nxp/khaje-nfc.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_ALOR),y)
