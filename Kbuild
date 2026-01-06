@@ -44,7 +44,9 @@ dtbo-y += st/art-nfc.dtbo \
           nxp/art-nfc.dtbo \
           nxp/art-nfc-sn220.dtbo \
           st/arth-nfc.dtbo \
-          st/artl-nfc.dtbo
+          st/artl-nfc.dtbo \
+          nxp/artl-nfc.dtbo \
+          nxp/artl-nfc-sn220.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_YUPIK), y)
