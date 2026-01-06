@@ -3,9 +3,6 @@
  * Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
  */
 
-/dts-v1/;
-/plugin/;
-
 &tlmm {
 	nfc {
 		nfc_int_active: nfc_int_active {

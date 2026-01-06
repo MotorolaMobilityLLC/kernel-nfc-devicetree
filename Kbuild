@@ -42,7 +42,9 @@ endif
 ifeq ($(CONFIG_ARCH_ART), y)
 dtbo-y += st/art-nfc.dtbo \
           nxp/art-nfc.dtbo \
-          nxp/art-nfc-sn220.dtbo
+          nxp/art-nfc-sn220.dtbo \
+          st/arth-nfc.dtbo \
+          st/artl-nfc.dtbo
 endif
 
 ifeq ($(CONFIG_ARCH_YUPIK), y)
