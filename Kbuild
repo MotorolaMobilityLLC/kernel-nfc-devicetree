@@ -44,6 +44,7 @@ dtbo-y += st/art-nfc.dtbo \
           nxp/art-nfc.dtbo \
           nxp/art-nfc-sn220.dtbo \
           st/arth-nfc.dtbo \
+          nxp/arth-nfc-sn220.dts \
           st/artl-nfc.dtbo \
           nxp/artl-nfc.dtbo \
           nxp/artl-nfc-sn220.dtbo
