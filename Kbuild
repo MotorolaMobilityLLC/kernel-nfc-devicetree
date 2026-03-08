@@ -68,6 +68,12 @@ dtbo-y += nxp/alor-nfc.dtbo
 dtbo-y += st/alor-nfc.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_PEBBLE),y)
+dtbo-y += st/pebble-nfc-st54l.dtbo \
+          nxp/pebble-nfc-sn220.dtbo \
+          nxp/pebble-nfc-sn300.dtbo
+endif
+
 always-y        := $(dtb-y) $(dtbo-y)
 subdir-y        := $(dts-dirs)
 clean-files     := *.dtb *.dtbo
