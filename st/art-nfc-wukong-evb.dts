@@ -1,0 +1,17 @@
+// SPDX-License-Identifier: BSD-3-Clause
+/*
+ * Copyright (c) Qualcomm Technologies, Inc. and/or its subsidiaries.
+ * base arth-nfc.dts
+ */
+
+/dts-v1/;
+/plugin/;
+
+#include "art-nfc-common-wukong-gpios.dtsi"
+/ {
+        model = "wukong";
+        compatible = "qcom,art";
+        qcom,msm-id = <707 0x10000>, <707 0x20000>,
+                      <708 0x10000>, <708 0x20000>;
+        qcom,board-id = <0x2000B 0>; 
+};
