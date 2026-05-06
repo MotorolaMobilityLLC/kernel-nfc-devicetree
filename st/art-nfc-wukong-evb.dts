@@ -8,10 +8,13 @@
 /plugin/;
 
 #include "art-nfc-common-wukong-gpios.dtsi"
+
+#define WUKONG_RADIO_NA 2
+
 / {
         model = "wukong";
         compatible = "qcom,art";
         qcom,msm-id = <707 0x10000>, <707 0x20000>,
                       <708 0x10000>, <708 0x20000>;
-        qcom,board-id = <0x10008 0>;
+        qcom,board-id = <0x41 9100>, <(WUKONG_RADIO_NA << 8 | 0x41) 9100>;
 };
