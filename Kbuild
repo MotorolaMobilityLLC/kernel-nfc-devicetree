@@ -68,6 +68,11 @@ dtbo-y += nxp/alor-nfc.dtbo
 dtbo-y += st/alor-nfc.dtbo
 endif
 
+ifeq ($(CONFIG_ARCH_COAST),y)
+dtbo-y += st/coast-nfc-st54l.dtbo \
+          nxp/coast-nfc-sn220.dtbo
+endif
+
 ifeq ($(CONFIG_ARCH_PEBBLE),y)
 dtbo-y += st/pebble-nfc-st54l.dtbo \
           nxp/pebble-nfc-sn220.dtbo \
